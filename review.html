@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Fitness (Review)</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Header Section Code -->
+
+    <header>
+
+        <a href="index.html" class="logo">Royal <span>Fitness</span></a>
+
+        <div class='bx bx-menu' id="menu-icon"></div>
+
+        <ul class="navbar">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="review.html">Review</a></li>
+        </ul>
+
+            <div class="top-btn">
+                <a href="#" class="nav-btn">Join Us</a>
+            </div>
+        
+    </header>
+    <!-- Review Section Code -->
+      <section class="review" id="review">
+        <div class="review-box">
+            <h2 class="heading">Client <span>Reviews</span></h2>
+
+            <div class="wrapper">
+                <div class="review-items">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.gsQxXIqfrH0IkvzE0fWhUgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                    <h2>Andrew</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>   
+                    </div>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos, iure.</p>
+
+                </div>
+            
+                <div class="review-items">
+                    <img src="8418-927-15041.jpg" alt="">
+                    <h2>Tristan</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i> 
+                    </div>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos, iure.</p>
+                    
+                </div>
+
+                <div class="review-items">
+                    <img src="https://cdn.yoo.rs/uploads/232791/photos/0faf1e933b0ddb273fd618b830362fe568c23042262c20d41733231895.jpg" alt="">
+                    <h2>Thomas</h2>
+                    <div class="rating">
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>
+                        <i class="bx bxs-star" id="Star"></i>   
+                    </div>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos, iure.</p>
+                    
+                </div>
+            </div>
+        </div>
+      </section>
+
+      
+
+       <!-- Footer Section Code -->
+
+      <footer class="footer">
+        <div class="social">
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+            <a href="#"><i class="bx bxl-linkedin"></i></a>
+        </div>
+
+        <p class="copyright">
+            &copy; Royal Fitness 2026 - All Rights Reserved
+        </p>
+      </footer>
+       <script>
+    // Select elements
+    const menuIcon = document.querySelector('#menu-icon');
+    const navbar = document.querySelector('.navbar');
+
+    // Toggle menu open/close
+    menuIcon.addEventListener('click', () => {
+        navbar.classList.toggle('active');
+        menuIcon.classList.toggle('bx-x'); // switch icon to "X"
+    });
+
+    // Close menu when clicking a link
+    document.querySelectorAll('.navbar a').forEach(link => {
+        link.addEventListener('click', () => {
+            navbar.classList.remove('active');
+            menuIcon.classList.remove('bx-x');
+        });
+    });
+</script>
+</body>
+</html>
